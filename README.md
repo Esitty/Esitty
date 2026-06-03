@@ -94,7 +94,7 @@ Demonstrates advanced SQL including `RANK() OVER (PARTITION BY)` window function
 
 ---
 
-### [Customer Churn Predictive Analytics](https://github.com/Esitty/customer-churn-predictive-analytics) · `MSc coursework`
+### [Customer Churn Predictive Analytics](https://github.com/Esitty/customer-churn-predictive-analytics) 
 
 `Python` `pandas` `numpy` `scikit-learn` `Predictive Modelling` `EDA`
 
@@ -102,7 +102,7 @@ Exploratory data analysis and predictive modelling to identify key variables ass
 
 ---
 
-### [Time Series Forecasting](https://github.com/Esitty/time-series-forecasting) · `MSc coursework`
+### [Time Series Forecasting](https://github.com/Esitty/time-series-forecasting) 
 
 `Python` `pandas` `numpy` `matplotlib` `Time Series` `Forecasting`
 
@@ -110,7 +110,7 @@ Time series analysis on historical data to identify trends, seasonality, and dem
 
 ---
 
-### [Algorithm Design & Implementation](https://github.com/Esitty/algorithm_design_and_implementation) · `MSc coursework`
+### [Algorithm Design & Implementation](https://github.com/Esitty/algorithm_design_and_implementation) 
 
 `Python` `Jupyter Notebook` `Algorithms` `Problem-solving`
 
