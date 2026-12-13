@@ -13,7 +13,7 @@ One question a business owner asked me recently stayed with me: *"After all your
 ---
 
 ## What I bring
-- 7 years of hands-on experience in operations and business intelligence; not theoretical, not academic
+- Several years of hands-on experience in operations and business intelligence; not theoretical, not academic
 - Deep domain expertise in fuel distribution, supply chain management, and operational performance analysis
 - Proven ability to translate complex operational data into insights that decision-makers can act on immediately
 - Experience leading BI teams, understanding what analysts need to produce and what stakeholders need to receive
